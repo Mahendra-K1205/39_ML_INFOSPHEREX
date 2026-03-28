@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+scikit-learn
+xgboost
+shap
+joblib
+pydantic
+numpy
+scipy
